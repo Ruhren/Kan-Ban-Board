@@ -1,0 +1,8 @@
+Ruha
+Sammy
+  Pen
+  Pencil
+  Book
+Kate
+  GPU
+  CPU-intel i 9
